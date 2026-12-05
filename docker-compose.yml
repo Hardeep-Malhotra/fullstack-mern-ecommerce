@@ -1,4 +1,3 @@
-
 services:
   redis:
     image: redis:7-alpine
@@ -31,7 +30,10 @@ services:
       - redis
 
   nginx:
-    image: nginx:alpine
+    build:
+      context: .
+      dockerfile: nginx/Dockerfile
+
     container_name: shopzy-ai-nginx
     restart: unless-stopped
 

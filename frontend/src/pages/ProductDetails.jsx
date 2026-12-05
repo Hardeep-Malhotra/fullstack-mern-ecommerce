@@ -35,7 +35,7 @@ import {
 
 import ReviewForm from "../components/review/ReviewForm";
 import ReviewList from "../components/review/ReviewList";
-import RatingSummary from "../components/review/Ratingsummary";
+import RatingSummary from "../components/review/RatingSummary";
 import AIReviewSummary from "../components/review/AIReviewSummary";
 
 // ==========================================

@@ -60,7 +60,7 @@ import SellerDashboard from "./pages/seller/sellerDashboard";
 import SellerProducts from "./pages/seller/SellerProducts";
 import SellerOrders from "./pages/seller/SellerOrders";
 import SellerOrderDetails from "./pages/seller/SellerOrderDetails";
-import SellerProductDetails from "./pages/seller/SellerProductDetails";
+import SellerProductDetails from "./pages/seller/Sellerproductdetails";
 
 // Route Guard
 import ProtectedRoute from "./components/route/ProtectedRoute";
