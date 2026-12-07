@@ -1,3 +1,4 @@
+
 services:
   redis:
     image: redis:7-alpine
@@ -24,6 +25,24 @@ services:
 
     environment:
       PORT: 8000
+      REDIS_URL: redis://redis:6379
+
+    depends_on:
+      - redis
+
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+
+    restart: unless-stopped
+
+    command: npm run worker
+
+    env_file:
+      - ./backend/config/config.env
+
+    environment:
       REDIS_URL: redis://redis:6379
 
     depends_on:

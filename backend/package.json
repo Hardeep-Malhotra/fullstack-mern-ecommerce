@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "worker": "node workers/emailWorker.js"
   },
   "repository": {
     "type": "git",

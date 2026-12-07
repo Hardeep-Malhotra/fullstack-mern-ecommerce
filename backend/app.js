@@ -4,6 +4,7 @@ import passport from "passport";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 
+import os from "node:os";
 import "./config/passport.js";
 import "./config/cloudinary.js";
 
@@ -66,6 +67,16 @@ app.use(cookieParser());
 // ==============================
 
 app.use(passport.initialize());
+
+
+// Temporary Load Balancing Test
+app.get("/api/lb-test", (req, res) => {
+    res.json({
+        message: "Load Balancing Test",
+        hostname: os.hostname(),
+        pid: process.pid,
+    });
+});
 
 // ==============================
 // API Routes
